@@ -1,13 +1,13 @@
 fonte,count
-https://www.facebook.com/,4000
-https://www.youtube.com/,2734
+https://www.facebook.com/,4001
+https://www.youtube.com/,2735
 https://www.instagram.com/,1699
 https://www.virgilio.it/,1568
-https://www.ansa.it/,1520
+https://www.ansa.it/,1521
 https://x.com/,1468
 https://www.rainews.it/,1317
-https://www.ilrestodelcarlino.it/,1281
-https://www.lanazione.it/,1007
+https://www.ilrestodelcarlino.it/,1282
+https://www.lanazione.it/,1008
 https://tg24.sky.it/,927
 https://www.ilfattoquotidiano.it/,858
 https://www.lastampa.it/,710
@@ -15,21 +15,21 @@ https://www.fanpage.it/,683
 https://www.ilgiorno.it/,632
 https://www.open.online/,603
 https://mediasetinfinity.mediaset.it/,513
-https://www.repubblica.it/,452
+https://www.repubblica.it/,453
 https://agenparl.eu/,375
 https://www.leggo.it/,362
 https://stream24.ilsole24ore.com/,338
-https://www.corriere.it/,328
+https://www.corriere.it/,329
 https://www.romatoday.it/,326
-https://www.adnkronos.com/,324
+https://www.adnkronos.com/,325
 https://www.dailymotion.com/,313
-https://www.unionesarda.it/,307
+https://www.unionesarda.it/,308
 https://www.avvenire.it/,304
 https://www.ilmessaggero.it/,298
 https://www.tgcom24.mediaset.it/,289
 https://www.today.it/,289
 https://www.ilsole24ore.com/,273
-https://ilmanifesto.it/,262
+https://ilmanifesto.it/,263
 https://www.ilmattino.it/,262
 https://www.lagazzettadelmezzogiorno.it/,246
 https://www.ilgiornale.it/,239
@@ -46,8 +46,8 @@ https://it.linkedin.com/,207
 https://www.vanityfair.it/,202
 https://www.agi.it/,199
 https://www.giustiziainsieme.it/,199
+https://www.iltirreno.it/,198
 https://www.9colonne.it/,196
-https://www.iltirreno.it/,196
 https://roma.corriere.it/,195
 https://www.palermotoday.it/,187
 https://roma.repubblica.it/,177
@@ -66,7 +66,7 @@ https://www.bolognatoday.it/,147
 https://www.la7.it/,147
 https://www.tecnicadellascuola.it/,146
 https://www.cdt.ch/,144
-https://www.larena.it/,143
+https://www.larena.it/,144
 https://www.tiktok.com/,143
 https://www.soroptimist.it/,137
 https://www.napolitoday.it/,132
@@ -267,6 +267,7 @@ https://www.aise.it/,47
 https://www.casertanews.it/,47
 https://corrierefiorentino.corriere.it/,46
 https://www.difesapopolo.it/,46
+https://www.ilpiccolo.it/,46
 https://www.iltrafiletto.it/,46
 https://www.intoscana.it/,46
 https://www.newtuscia.it/,46
@@ -275,7 +276,6 @@ https://www.rovigo.news/,46
 https://www.stampareggiana.it/,46
 https://www.studocu.com/,46
 https://www.africarivista.it/,45
-https://www.ilpiccolo.it/,45
 https://www.latinaoggi.eu/,45
 https://www.legnanonews.com/,45
 https://www.radiopopolare.it/,45
@@ -344,6 +344,7 @@ https://www.ilvibonese.it/,37
 https://www.mondadoristore.it/,37
 https://www.ore12.net/,37
 https://www.ravennaedintorni.it/,37
+https://www.simcarabinieri.it/,37
 https://napolitan.it/,36
 https://newsicilia.it/,36
 https://riforma.it/,36
@@ -354,7 +355,6 @@ https://www.esperienzeconilsud.it/,36
 https://www.marieclaire.it/,36
 https://www.sassaritoday.it/,36
 https://www.savethechildren.it/,36
-https://www.simcarabinieri.it/,36
 https://www.siracusaoggi.it/,36
 http://met.provincia.fi.it/,35
 https://gazzettadelsud.it/,35
@@ -444,6 +444,7 @@ https://www.mondoreale.it/,29
 https://www.persemprenews.it/,29
 https://www.puglialive.net/,29
 https://www.quotidianodelsud.it/,29
+https://www.quotidianopiemontese.it/,29
 https://www.reggiotv.it/,29
 https://www.startupbusiness.it/,29
 https://www.trentotoday.it/,29
@@ -457,9 +458,9 @@ https://tuttoggi.info/,28
 https://www.calabriainchieste.it/,28
 https://www.cittagora.it/,28
 https://www.dinamopress.it/,28
+https://www.lagone.it/,28
 https://www.laprovinciadicomo.it/,28
 https://www.quintopotere.it/,28
-https://www.quotidianopiemontese.it/,28
 https://www.raiplaysound.it/,28
 https://www.targatocn.it/,28
 https://www.telefriuli.it/,28
@@ -475,7 +476,6 @@ https://www.corrierecesenate.it/,27
 https://www.gaeta.it/,27
 https://www.gazzetta.it/,27
 https://www.gazzettadalba.it/,27
-https://www.lagone.it/,27
 https://www.lavocedelpopolo.it/,27
 https://www.mondosanita.it/,27
 https://www.occhioallanotizia.it/,27
@@ -616,6 +616,7 @@ https://mowmag.com/,21
 https://primaillevante.it/,21
 https://secondotempo.cattolicanews.it/,21
 https://www.ascuolaoggi.com/,21
+https://www.ciociariaoggi.it/,21
 https://www.cittanuova.it/,21
 https://www.coe.int/,21
 https://www.comune.reggioemilia.it/,21
@@ -658,7 +659,6 @@ https://www.aibi.it/,20
 https://www.aics.gov.it/,20
 https://www.amnesty.it/,20
 https://www.approdocalabria.it/,20
-https://www.ciociariaoggi.it/,20
 https://www.comune.bologna.it/,20
 https://www.comune.rivadelgarda.tn.it/,20
 https://www.dedalomultimedia.org/,20
@@ -737,6 +737,7 @@ https://panoramadellasanita.it/,18
 https://perugiacomunica.comune.perugia.it/,18
 https://www.amicodelpopolo.it/,18
 https://www.casainternazionaledelledonne.org/,18
+https://www.casateonline.it/,18
 https://www.cascinanotizie.it/,18
 https://www.cinemaitaliano.info/,18
 https://www.conibambini.org/,18
@@ -748,6 +749,7 @@ https://www.ilfattovesuviano.it/,18
 https://www.ilgiornaleditalia.it/,18
 https://www.ilgiunco.net/,18
 https://www.ilmattinoquotidiano.it/,18
+https://www.letteraemme.it/,18
 https://www.liguria.cgil.it/,18
 https://www.luccaindiretta.it/,18
 https://www.mentelocale.it/,18
@@ -779,7 +781,6 @@ https://www.auslromagna.it/,17
 https://www.badtaste.it/,17
 https://www.cagliaripad.it/,17
 https://www.calabriareportage.it/,17
-https://www.casateonline.it/,17
 https://www.cnpadc.it/,17
 https://www.comingsoon.it/,17
 https://www.comune.brescia.it/,17
@@ -798,7 +799,6 @@ https://www.ilmitte.com/,17
 https://www.iltascabile.com/,17
 https://www.iltempo.it/,17
 https://www.lanuovaprovincia.it/,17
-https://www.letteraemme.it/,17
 https://www.linkedin.com/,17
 https://www.micromega.net/,17
 https://www.molisenetwork.net/,17
@@ -1211,6 +1211,7 @@ https://www.radiogalileo.it/,11
 https://www.ragusaoggi.it/,11
 https://www.rivieratime.news/,11
 https://www.rtmweb.it/,11
+https://www.spreaker.com/,11
 https://www.tele8tv.it/,11
 https://www.telegolfo.com/,11
 https://www.terzobinario.it/,11
@@ -1312,7 +1313,6 @@ https://www.scienzainrete.it/,10
 https://www.settenews.it/,10
 https://www.skuola.net/,10
 https://www.sospsiche.it/,10
-https://www.spreaker.com/,10
 https://www.stampalibera.it/,10
 https://www.studenti.it/,10
 https://www.stuttgart.de/,10
@@ -1766,6 +1766,7 @@ https://ferrara.csvterrestensi.it/,6
 https://flore.unifi.it/,6
 https://gdc.ancidigitale.it/,6
 https://giulia.globalist.it/,6
+https://gofasano.com/,6
 https://grp.it/,6
 https://hopemedia.it/,6
 https://imperiapost.it/,6
@@ -1959,7 +1960,6 @@ https://focusonafrica.info/,5
 https://foggia.corriere.it/,5
 https://formiche.net/,5
 https://giffoni.it/,5
-https://gofasano.com/,5
 https://gognablog.sherpa-gate.com/,5
 https://guidatv.quotidiano.net/,5
 https://ilcentrotirreno.it/,5
@@ -2927,6 +2927,7 @@ https://www.gbopera.it/,3
 https://www.gdoweek.it/,3
 https://www.genteveneta.it/,3
 https://www.giornale7.it/,3
+https://www.giornaledilipari.it/,3
 https://www.giornalepartiteiva.it/,3
 https://www.giornaliste.org/,3
 https://www.giustizia-amministrativa.it/,3
@@ -3844,7 +3845,6 @@ https://www.giappichelli.it/,2
 https://www.gioialibera.it/,2
 https://www.giornaledelbisenzio.it/,2
 https://www.giornaledellalibreria.it/,2
-https://www.giornaledilipari.it/,2
 https://www.giornaleinfobrianza.it/,2
 https://www.giovinazzoviva.it/,2
 https://www.giustizia.it/,2
@@ -5039,6 +5039,7 @@ https://journals.francoangeli.it/,1
 https://journals.openedition.org/,1
 https://kapsalonclipz.be/,1
 https://kidpass.it/,1
+https://kmetro0.eu/,1
 https://kosovapress.com/,1
 https://krib.bg/,1
 https://kritica.it/,1
@@ -7909,6 +7910,7 @@ https://www.studiolegalefoschinipagani.it/,1
 https://www.studiolegalelabonia.it/,1
 https://www.studiolegalemotisi.it/,1
 https://www.studiooralegale.it/,1
+https://www.studioscalise.com/,1
 https://www.suffragettecinema.org/,1
 https://www.suoredonorione.org/,1
 https://www.superguidatv.it/,1
@@ -8106,6 +8108,7 @@ https://www.vistaterra.it/,1
 https://www.vitulazio.it/,1
 https://www.vivendopalermo.it/,1
 https://www.viverecamerino.it/,1
+https://www.viverecivitanova.it/,1
 https://www.viverefoligno.it/,1
 https://www.vivereinsardegna.it/,1
 https://www.viverelombardia.it/,1
