@@ -1,13 +1,13 @@
 fonte,count
-https://www.facebook.com/,4007
+https://www.facebook.com/,4008
 https://www.youtube.com/,2739
 https://www.instagram.com/,1702
 https://www.virgilio.it/,1575
 https://www.ansa.it/,1522
 https://x.com/,1472
-https://www.rainews.it/,1319
+https://www.rainews.it/,1320
 https://www.ilrestodelcarlino.it/,1283
-https://www.lanazione.it/,1014
+https://www.lanazione.it/,1015
 https://tg24.sky.it/,927
 https://www.ilfattoquotidiano.it/,861
 https://www.lastampa.it/,711
@@ -63,8 +63,8 @@ https://www.corriereadriatico.it/,156
 https://alleyoop.ilsole24ore.com/,154
 https://www.lapiazzaweb.it/,153
 https://www.bolognatoday.it/,147
+https://www.cdt.ch/,147
 https://www.la7.it/,147
-https://www.cdt.ch/,146
 https://www.tecnicadellascuola.it/,146
 https://www.tiktok.com/,145
 https://www.larena.it/,144
@@ -174,10 +174,10 @@ https://www.metropolisweb.it/,70
 https://telenorba.it/,69
 https://www.chietitoday.it/,68
 https://www.civonline.it/,68
+https://www.lanuovacalabria.it/,68
 https://www.laquilablog.it/,68
 https://m.cronachemaceratesi.it/,67
 https://www.firenzedintorni.it/,67
-https://www.lanuovacalabria.it/,67
 https://www.parmatoday.it/,67
 https://www.senato.it/,67
 https://comunicazione.camera.it/,66
@@ -262,11 +262,11 @@ https://www2.comune.milano.it/,49
 https://napoli.corriere.it/,48
 https://www.bluewin.ch/,48
 https://www.consiglio.regione.fvg.it/pagineinterne//Portale/,48
+https://www.notizie.it/,48
 https://www.torinocronaca.it/,48
 https://www.aise.it/,47
 https://www.casertanews.it/,47
 https://www.newtuscia.it/,47
-https://www.notizie.it/,47
 https://corrierefiorentino.corriere.it/,46
 https://www.difesapopolo.it/,46
 https://www.ilpiccolo.it/,46
@@ -472,6 +472,7 @@ https://edunews24.it/,27
 https://ledicola.it/,27
 https://palermo.gds.it/,27
 https://www.borderline24.com/,27
+https://www.cityrumorsabruzzo.it/,27
 https://www.corrierecesenate.it/,27
 https://www.gaeta.it/,27
 https://www.gazzetta.it/,27
@@ -499,7 +500,6 @@ https://unipd-centrodirittiumani.it/,26
 https://verdisinistra.it/,26
 https://www.anteprima24.it/,26
 https://www.bellunopress.it/,26
-https://www.cityrumorsabruzzo.it/,26
 https://www.cr.campania.it/,26
 https://www.galluraoggi.it/,26
 https://www.grandangoloagrigento.it/,26
@@ -570,6 +570,7 @@ https://www.gazetaexpress.com/,23
 https://www.gazzettadisiena.it/,23
 https://www.ilcrotonese.it/,23
 https://www.isnews.it/,23
+https://www.lameziaterme.it/,23
 https://www.linkiesta.it/,23
 https://www.napolivillage.com/,23
 https://www.nove.firenze.it/,23
@@ -595,7 +596,6 @@ https://www.ilgazzettinometropolitano.it/,22
 https://www.infocilento.it/,22
 https://www.infopal.it/,22
 https://www.kalaritanamedia.it/,22
-https://www.lameziaterme.it/,22
 https://www.lanuovariviera.it/,22
 https://www.lecronachelucane.it/,22
 https://www.luinonotizie.it/,22
@@ -1191,6 +1191,7 @@ https://www.ildomanibleo.com/,11
 https://www.ilfriuli.it/,11
 https://www.ilrisveglio-online.it/,11
 https://www.informatorevigevanese.it/,11
+https://www.lagazzettadisansevero.it/,11
 https://www.lanovitaonline.it/,11
 https://www.latestatamagazine.it/,11
 https://www.leccoonline.com/,11
@@ -1289,7 +1290,6 @@ https://www.invictapalestina.org/,10
 https://www.juorno.it/,10
 https://www.lacapitalenews.it/,10
 https://www.lacasadelledonnemodena.it/,10
-https://www.lagazzettadisansevero.it/,10
 https://www.lamescolanza.com/,10
 https://www.laprovinciadivarese.it/,10
 https://www.lasiritide.it/,10
@@ -1366,6 +1366,7 @@ https://www.cantiereterzosettore.it/,9
 https://www.castelvetranoselinunte.it/,9
 https://www.cdls.sm/,9
 https://www.centrostudilivatino.it/,9
+https://www.ciranopost.com/,9
 https://www.cittametropolitana.torino.it/,9
 https://www.comune.arco.tn.it/,9
 https://www.comune.pesaro.pu.it/,9
@@ -1489,7 +1490,6 @@ https://www.asianews.it/,8
 https://www.atlanteguerre.it/,8
 https://www.bassanonet.it/,8
 https://www.calabriamagnifica.it/,8
-https://www.ciranopost.com/,8
 https://www.coldiretti.it/,8
 https://www.comune.cinisello-balsamo.mi.it/,8
 https://www.comune.crotone.it/,8
@@ -1699,6 +1699,7 @@ https://www.magazine.unimore.it/,7
 https://www.manduriaoggi.it/,7
 https://www.marigliano.net/,7
 https://www.marsalalive.it/,7
+https://www.media2000.it/,7
 https://www.mediciconlafrica.org/,7
 https://www.mescalina.it/,7
 https://www.monolitenotizie.it/,7
@@ -1885,7 +1886,6 @@ https://www.lifegate.it/,6
 https://www.localteam.it/,6
 https://www.lsdmagazine.com/,6
 https://www.marcoaurelio.comune.roma.it/,6
-https://www.media2000.it/,6
 https://www.meridiananotizie.it/,6
 https://www.mondiversi.it/,6
 https://www.monrealenews.it/,6
@@ -2323,6 +2323,7 @@ https://primacremona.it/,4
 https://primopianomolise.it/,4
 https://prolifeinsieme.it/,4
 https://qoshe.com/,4
+https://quotidianodipalermo.it/,4
 https://radioglobo.it/,4
 https://radionorba.it/,4
 https://radiostereosantagata.it/,4
@@ -2748,7 +2749,6 @@ https://prometeo.adnkronos.com/,3
 https://provincia.teramo.it/,3
 https://provinciagranda.it/,3
 https://quifinanza.it/,3
-https://quotidianodipalermo.it/,3
 https://radiocapodistria.rtvslo.si/,3
 https://radiosonar.net/,3
 https://ragusa.lasicilia.it/,3
@@ -3799,6 +3799,7 @@ https://www.eticanews.it/,2
 https://www.eticasgr.com/,2
 https://www.eventidizona.it/,2
 https://www.eventivenetando.it/,2
+https://www.exhimusic.com/,2
 https://www.fantapolnews.it/,2
 https://www.fastwebvodafone.it/,2
 https://www.fatebenefratelli.it/,2
@@ -5002,6 +5003,7 @@ https://iovivobene.it/,1
 https://ipceinaudivarese.edu.it/,1
 https://iperborea.com/,1
 https://ipsico.it/,1
+https://iqdc.eu/,1
 https://iris.unina.it/,1
 https://iris.univr.it/,1
 https://irpimedia.irpi.eu/,1
@@ -5397,6 +5399,7 @@ https://realcultura.it/,1
 https://recenserie.com/,1
 https://red-live.it/,1
 https://reggenzadellarepubblica.sm/,1
+https://reggioemilia.cna.it/,1
 https://regione.sicilia.it/,1
 https://research.unite.it/,1
 https://resourcecentre.savethechildren.net/,1
@@ -5995,6 +5998,7 @@ https://www.calciomercato.com/,1
 https://www.calcionapoli24.it/,1
 https://www.calendariopodismo.it/,1
 https://www.caliaitalia.com/,1
+https://www.calnews.it/,1
 https://www.camereminorili.it/,1
 https://www.cammino.org/,1
 https://www.campadidanza.it/,1
@@ -6565,7 +6569,6 @@ https://www.eventiatmilano.it/,1
 https://www.eventiemilia.it/,1
 https://www.eventinews24.com/,1
 https://www.everyeye.it/,1
-https://www.exhimusic.com/,1
 https://www.experiences.it/,1
 https://www.fabbricadelvapore.org/,1
 https://www.faberbox.it/,1
@@ -7017,6 +7020,7 @@ https://www.istitutogalvaniiodi.it/,1
 https://www.istitutoguala.edu.it/,1
 https://www.istitutolavagno.edu.it/,1
 https://www.istitutolorenzinipescia.edu.it/,1
+https://www.istitutomontani.edu.it/,1
 https://www.istitutomusatti.edu.it/,1
 https://www.istitutopaolobaffi.edu.it/,1
 https://www.istitutopertiniafragola.it/,1
