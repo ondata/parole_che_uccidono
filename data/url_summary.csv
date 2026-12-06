@@ -1,13 +1,13 @@
 fonte,count
-https://www.facebook.com/,4066
+https://www.facebook.com/,4067
 https://www.youtube.com/,2766
-https://www.instagram.com/,1730
+https://www.instagram.com/,1731
 https://www.virgilio.it/,1590
 https://www.ansa.it/,1541
 https://x.com/,1480
 https://www.rainews.it/,1330
-https://www.ilrestodelcarlino.it/,1299
-https://www.lanazione.it/,1037
+https://www.ilrestodelcarlino.it/,1302
+https://www.lanazione.it/,1040
 https://tg24.sky.it/,944
 https://www.ilfattoquotidiano.it/,867
 https://www.lastampa.it/,718
@@ -18,14 +18,14 @@ https://mediasetinfinity.mediaset.it/,523
 https://www.repubblica.it/,458
 https://agenparl.eu/,376
 https://www.leggo.it/,368
-https://stream24.ilsole24ore.com/,342
+https://stream24.ilsole24ore.com/,343
 https://www.corriere.it/,331
 https://www.adnkronos.com/,327
 https://www.romatoday.it/,327
 https://www.dailymotion.com/,315
 https://www.unionesarda.it/,314
-https://www.avvenire.it/,306
-https://www.ilmessaggero.it/,299
+https://www.avvenire.it/,307
+https://www.ilmessaggero.it/,300
 https://www.tgcom24.mediaset.it/,291
 https://www.today.it/,290
 https://www.ilsole24ore.com/,278
@@ -66,7 +66,7 @@ https://www.bolognatoday.it/,153
 https://www.cdt.ch/,150
 https://www.la7.it/,147
 https://www.tecnicadellascuola.it/,147
-https://www.tiktok.com/,146
+https://www.tiktok.com/,147
 https://www.larena.it/,145
 https://www.soroptimist.it/,140
 https://www.napolitoday.it/,132
@@ -207,8 +207,8 @@ https://palermo.repubblica.it/,60
 https://torino.corriere.it/,60
 https://www.altoadige.it/,60
 https://www.corrierealpi.it/,60
+https://www.ilfoglio.it/,60
 https://bologna.repubblica.it/,59
-https://www.ilfoglio.it/,59
 https://www.iltquotidiano.it/,59
 https://www.reggiotoday.it/,59
 https://www.zazoom.it/,59
@@ -766,6 +766,7 @@ https://www.opl.it/,18
 https://www.parmadaily.it/,18
 https://www.quotidianocontribuenti.com/,18
 https://www.ragusah24.it/,18
+https://www.ravennawebtv.it/,18
 https://www.rete8.it/,18
 https://www.romagnanotizie.net/,18
 https://www.sardiniapost.it/,18
@@ -817,7 +818,6 @@ https://www.pianainforma.it/,17
 https://www.radiocittafujiko.it/,17
 https://www.radiocolonna.it/,17
 https://www.ravenna24ore.it/,17
-https://www.ravennawebtv.it/,17
 https://www.regione.puglia.it/,17
 https://www.rgunotizie.it/,17
 https://www.salvisjuribus.it/,17
@@ -853,6 +853,7 @@ https://www.italiannetwork.it/,16
 https://www.laprovinciadifermo.com/,16
 https://www.lavalleenotizie.it/,16
 https://www.liguria24.it/,16
+https://www.matesenews.it/,16
 https://www.nigrizia.it/,16
 https://www.notiziediprato.it/,16
 https://www.ondanews.it/,16
@@ -907,7 +908,6 @@ https://www.latestata.it/,15
 https://www.lavitadelpopolo.it/,15
 https://www.lecceoggi.com/,15
 https://www.mallorca.com/,15
-https://www.matesenews.it/,15
 https://www.ondatv.tv/,15
 https://www.orvietonews.it/,15
 https://www.popolis.it/,15
@@ -3453,6 +3453,7 @@ https://notiziedi.it/,2
 https://novaranetweek.it/,2
 https://novionline.ilpiccolo.net/,2
 https://ntplusediliziaeterritorio.ilsole24ore.com/,2
+https://ntwpress.it/,2
 https://oa.inapp.gov.it/,2
 https://odmbologna.it/,2
 https://olbianova.it/,2
@@ -4564,6 +4565,7 @@ https://ca-milano.giustizia.it/,1
 https://cagliari.lamilano.it/,1
 https://cagliariturismo.comune.cagliari.it/,1
 https://calabria.lamilano.it/,1
+https://calabriachannel.it/,1
 https://calabriaeuropa.regione.calabria.it/,1
 https://calabriaonweb.it/,1
 https://calabriastraordinaria.it/,1
@@ -4648,6 +4650,7 @@ https://comprensivoviaolcese.edu.it/,1
 https://comune.agrigento.it/,1
 https://comune.arquatascrivia.al.it/,1
 https://comune.bacoli.na.it/,1
+https://comune.barzano.lc.it/,1
 https://comune.bibbona.li.it/,1
 https://comune.bosa.or.it/,1
 https://comune.brescia.it/,1
@@ -5274,7 +5277,6 @@ https://notiziariocasertano.wordpress.com/,1
 https://notruefeminist.com/,1
 https://novate-milanese.e-pal.it/,1
 https://novecaringhumans.org/,1
-https://ntwpress.it/,1
 https://nuovagazzettadisaluzzo.it/,1
 https://nuovecronache.com/,1
 https://nuovo.veronatrento.it/,1
@@ -5552,6 +5554,7 @@ https://spazioliberoblog.com/,1
 https://spettacoli.tiscali.it/,1
 https://spettacolo.periodicodaily.com/,1
 https://speziamirror.it/,1
+https://spi.cgilmodena.it/,1
 https://spicgilbrianza.it/,1
 https://spondasud.it/,1
 https://sport.virgilio.it/,1
@@ -5903,6 +5906,7 @@ https://www.asp.messina.it/,1
 https://www.asphi.it/,1
 https://www.aspicodv.com/,1
 https://www.asroma.com/,1
+https://www.assergiracconta.it/,1
 https://www.assind.cr.it/,1
 https://www.assinews.it/,1
 https://www.assisioggi.it/,1
@@ -6449,6 +6453,7 @@ https://www.corrierediarezzo.it/,1
 https://www.corrierediaversaegiugliano.it/,1
 https://www.corrieredilaspezia.it/,1
 https://www.corrieredimaremma.it/,1
+https://www.corrieredipalermo.it/,1
 https://www.corrierediroma.it/,1
 https://www.corriereditalia.de/,1
 https://www.corrierenerd.it/,1
