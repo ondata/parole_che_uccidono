@@ -1,13 +1,13 @@
 fonte,count
 https://www.facebook.com/,4072
-https://www.youtube.com/,2767
-https://www.instagram.com/,1735
+https://www.youtube.com/,2768
+https://www.instagram.com/,1736
 https://www.virgilio.it/,1591
 https://www.ansa.it/,1543
 https://x.com/,1483
 https://www.rainews.it/,1332
-https://www.ilrestodelcarlino.it/,1303
-https://www.lanazione.it/,1044
+https://www.ilrestodelcarlino.it/,1304
+https://www.lanazione.it/,1045
 https://tg24.sky.it/,944
 https://www.ilfattoquotidiano.it/,869
 https://www.lastampa.it/,719
@@ -101,10 +101,10 @@ https://lespresso.it/,110
 https://www.lasicilia.it/,110
 https://www.agrigentonotizie.it/,107
 https://www.cataniatoday.it/,107
+https://www.forlitoday.it/,107
 https://www.mattinopadova.it/,107
 https://www.perugiatoday.it/,107
 https://it.cibercuba.com/,106
-https://www.forlitoday.it/,106
 https://www.ilsecoloxix.it/,105
 https://www.vaticannews.va/,105
 https://torinocronaca.it/,104
@@ -132,7 +132,7 @@ https://www.corrieredellacalabria.it/,90
 https://corrieredibologna.corriere.it/,89
 https://www.lidentita.it/,89
 https://ilgiornalepopolare.it/,88
-https://www.malpensa24.it/,87
+https://www.malpensa24.it/,88
 https://www.vita.it/,87
 https://www.uisp.it/,86
 https://www.interno.gov.it/,84
@@ -530,6 +530,7 @@ https://www.toscana-notizie.it/,25
 https://www.ufficiostampa.provincia.tn.it/,25
 https://www.unionemonregalese.it/,25
 https://aostasera.it/,24
+https://casertaweb.com/,24
 https://cinecittanews.it/,24
 https://coriglianocalabro.it/,24
 https://euroborsa.it/,24
@@ -563,7 +564,6 @@ https://www.victorialibertas.it/,24
 https://www.vitawebtv.it/,24
 https://www.wired.it/,24
 https://altreconomia.it/,23
-https://casertaweb.com/,23
 https://corrierediarezzo.it/,23
 https://daily.veronanetwork.it/,23
 https://farmaciavirtuale.it/,23
@@ -1779,6 +1779,7 @@ https://change.org/,6
 https://cittadino.ca/,6
 https://comunicacity.net/,6
 https://confartigianato.verona.it/,6
+https://coratolive.it/,6
 https://corrierepratese.it/,6
 https://culture.roma.it/,6
 https://decentramento.comune.torino.it/,6
@@ -1971,7 +1972,6 @@ https://community.omniavis.it/,5
 https://comozero.it/,5
 https://confprofessioni.eu/,5
 https://consumatori.coop.it/,5
-https://coratolive.it/,5
 https://cronacatorino.it/,5
 https://cultura.tiscali.it/,5
 https://cuneo.confartigianato.it/,5
@@ -1992,6 +1992,7 @@ https://ilgiornaledellazio.it/,5
 https://ilgiornaledichieti.it/,5
 https://ilnuovoonline.it/,5
 https://it.gariwo.net/,5
+https://it.headtopics.com/,5
 https://it.ign.com/,5
 https://it.marketscreener.com/,5
 https://kisskiss.it/,5
@@ -2326,7 +2327,6 @@ https://insegreto.com/,4
 https://irriverentemente.com/,4
 https://istitutoarmandocurcio.it/,4
 https://istoreco.re.it/,4
-https://it.headtopics.com/,4
 https://it.jooble.org/,4
 https://italianismo.com.br/,4
 https://lanuovacalabria.it/,4
@@ -2379,6 +2379,7 @@ https://www.105tv.it/,4
 https://www.4live.it/,4
 https://www.7comunionline.it/,4
 https://www.94018.it/,4
+https://www.aboutartonline.com/,4
 https://www.abruzzo24ore.tv/,4
 https://www.adhocnews.it/,4
 https://www.almablog.it/,4
@@ -2603,6 +2604,7 @@ https://www.svsdad.it/,4
 https://www.teatrodellatoscana.it/,4
 https://www.teatroecritica.net/,4
 https://www.telecitta.tv/,4
+https://www.tgabruzzo24.com/,4
 https://www.tgmax.it/,4
 https://www.tgregione.it/,4
 https://www.thrillermagazine.it/,4
@@ -2821,7 +2823,6 @@ https://wildbeimwild.com/,3
 https://www.105.net/,3
 https://www.7goldtelepadova.tv/,3
 https://www.abi.it/,3
-https://www.aboutartonline.com/,3
 https://www.abruzzoindependent.it/,3
 https://www.academia.edu/,3
 https://www.agenfood.it/,3
@@ -3163,7 +3164,6 @@ https://www.telesettelaghi.it/,3
 https://www.telespazioplay.com/,3
 https://www.tempoliberotoscana.it/,3
 https://www.territoribresciani.it/,3
-https://www.tgabruzzo24.com/,3
 https://www.tgroseto.it/,3
 https://www.thegoodintown.it/,3
 https://www.torinopost.it/,3
@@ -3496,6 +3496,7 @@ https://quotidianopiacenza.online/,2
 https://radicali.it/,2
 https://radiocapri.it/,2
 https://radionapolicentro.it/,2
+https://radiophonica.adisu.umbria.it/,2
 https://radiosalute.it/,2
 https://radiotusciaevents.com/,2
 https://realdangerofmusic.com/,2
@@ -5433,7 +5434,6 @@ https://radioarc.it/,1
 https://radiocasertatv.it/,1
 https://radiofm1.it/,1
 https://radionumberone.it/,1
-https://radiophonica.adisu.umbria.it/,1
 https://radiorock.it/,1
 https://radiospazionoi.chiesadipalermo.it/,1
 https://raisenior.it/,1
@@ -5688,6 +5688,7 @@ https://varesempre.it/,1
 https://varesepress.info/,1
 https://vcircolocerignola.edu.it/,1
 https://vecchiosito.iccomorebbio.edu.it/,1
+https://veneto.piazzainfesta.it/,1
 https://verona.lamilano.it/,1
 https://viaggiarecontrolaviolenza.it/,1
 https://vicoequenseonline.blogspot.com/,1
@@ -7392,6 +7393,7 @@ https://www.media.stellantis.com/,1
 https://www.mediaesipario.it/,1
 https://www.mediafriends.it/,1
 https://www.mediaoneonline.it/,1
+https://www.mediapress24.it/,1
 https://www.mediasetplay.mediaset.it/,1
 https://www.mediatrends.it/,1
 https://www.medicalexcellencetv.it/,1
