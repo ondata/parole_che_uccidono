@@ -1,5 +1,5 @@
 fonte,count
-https://www.facebook.com/,4082
+https://www.facebook.com/,4084
 https://www.youtube.com/,2774
 https://www.instagram.com/,1738
 https://www.virgilio.it/,1592
@@ -7,17 +7,17 @@ https://www.ansa.it/,1548
 https://x.com/,1485
 https://www.rainews.it/,1333
 https://www.ilrestodelcarlino.it/,1304
-https://www.lanazione.it/,1046
+https://www.lanazione.it/,1047
 https://tg24.sky.it/,945
 https://www.ilfattoquotidiano.it/,871
 https://www.lastampa.it/,719
 https://www.fanpage.it/,691
-https://www.ilgiorno.it/,642
+https://www.ilgiorno.it/,643
 https://www.open.online/,605
 https://mediasetinfinity.mediaset.it/,529
 https://www.repubblica.it/,458
 https://agenparl.eu/,376
-https://www.leggo.it/,371
+https://www.leggo.it/,372
 https://stream24.ilsole24ore.com/,344
 https://www.corriere.it/,333
 https://www.adnkronos.com/,328
@@ -29,7 +29,7 @@ https://www.ilmessaggero.it/,303
 https://www.tgcom24.mediaset.it/,292
 https://www.today.it/,290
 https://www.ilsole24ore.com/,280
-https://www.ilmattino.it/,266
+https://www.ilmattino.it/,267
 https://ilmanifesto.it/,265
 https://www.lagazzettadelmezzogiorno.it/,249
 https://www.ilgiornale.it/,243
@@ -89,10 +89,10 @@ https://notizie.tiscali.it/,115
 https://www.messinatoday.it/,115
 https://www.varesenews.it/,115
 https://www.brindisireport.it/,114
+https://www.tio.ch/,114
 https://www.genovatoday.it/,113
 https://www.laregione.ch/,113
 https://www.lecceprima.it/,113
-https://www.tio.ch/,113
 https://milano.corriere.it/,112
 https://www.giornalelavoce.it/,112
 https://www.prealpina.it/,111
@@ -135,10 +135,10 @@ https://ilgiornalepopolare.it/,89
 https://www.malpensa24.it/,88
 https://www.vita.it/,87
 https://www.uisp.it/,86
+https://www.antennasud.com/,84
 https://www.interno.gov.it/,84
 https://27esimaora.corriere.it/,83
 https://video.corriere.it/,83
-https://www.antennasud.com/,83
 https://askanews.it/,82
 https://www.centropagina.it/,82
 https://www.collettiva.it/,82
@@ -203,19 +203,19 @@ https://www.firenzetoday.it/,62
 https://www.zazoom.it/,62
 https://qds.it/,61
 https://tgverona.telenuovo.it/,61
+https://www.corrierealpi.it/,61
 https://www.vietnam.vn/,61
 https://palermo.repubblica.it/,60
 https://torino.corriere.it/,60
 https://www.altoadige.it/,60
-https://www.corrierealpi.it/,60
 https://www.ilfoglio.it/,60
 https://bologna.repubblica.it/,59
 https://www.ilroma.net/,59
 https://www.iltquotidiano.it/,59
+https://www.internazionale.it/,59
 https://www.reggiotoday.it/,59
 https://buonasera24.it/,58
 https://torino.repubblica.it/,58
-https://www.internazionale.it/,58
 https://www.messaggeroveneto.it/,58
 https://www.rai.it/,58
 https://www.secoloditalia.it/,58
@@ -762,10 +762,12 @@ https://www.iltempo.it/,18
 https://www.letteraemme.it/,18
 https://www.liguria.cgil.it/,18
 https://www.mentelocale.it/,18
+https://www.newsistruzione.it/,18
 https://www.ntr24.tv/,18
 https://www.opl.it/,18
 https://www.panorama.it/,18
 https://www.parmadaily.it/,18
+https://www.pianainforma.it/,18
 https://www.quotidianocontribuenti.com/,18
 https://www.ragusah24.it/,18
 https://www.ravennawebtv.it/,18
@@ -815,10 +817,8 @@ https://www.lanuovaprovincia.it/,17
 https://www.linkedin.com/,17
 https://www.micromega.net/,17
 https://www.molisenetwork.net/,17
-https://www.newsistruzione.it/,17
 https://www.novaradio.info/,17
 https://www.odg.it/,17
-https://www.pianainforma.it/,17
 https://www.radiocittafujiko.it/,17
 https://www.radiocolonna.it/,17
 https://www.ravenna24ore.it/,17
@@ -1036,6 +1036,7 @@ https://www.lavitacattolica.it/,13
 https://www.livornotoday.it/,13
 https://www.lostrillone.tv/,13
 https://www.manfredonianews.it/,13
+https://www.mim.gov.it/,13
 https://www.padovanews.it/,13
 https://www.policlinico.mi.it/,13
 https://www.positanonews.it/,13
@@ -1113,7 +1114,6 @@ https://www.italia2news.it/,12
 https://www.lagazzettadisansevero.it/,12
 https://www.lospecialegiornale.it/,12
 https://www.milanopost.info/,12
-https://www.mim.gov.it/,12
 https://www.navuss.it/,12
 https://www.nuovodialogo.com/,12
 https://www.peacelink.it/,12
@@ -1321,6 +1321,7 @@ https://www.primopianomolise.it/,10
 https://www.pugliain.net/,10
 https://www.radiomugello.it/,10
 https://www.reteabruzzo.com/,10
+https://www.rivisteweb.it/,10
 https://www.salernoinweb.it/,10
 https://www.saluteinternazionale.info/,10
 https://www.sanita33.it/,10
@@ -1440,7 +1441,6 @@ https://www.radiopnr.it/,9
 https://www.redacon.it/,9
 https://www.regione.lazio.it/,9
 https://www.risoluto.it/,9
-https://www.rivisteweb.it/,9
 https://www.santannapisa.it/,9
 https://www.sololecce.it/,9
 https://www.studiocataldi.it/,9
@@ -1829,6 +1829,7 @@ https://quotidianodipalermo.it/,6
 https://radioblackout.org/,6
 https://rbe.it/,6
 https://rewriters.it/,6
+https://rivisteweb.it/,6
 https://rtl.it/,6
 https://sdnews.it/,6
 https://sicilia.lidentita.it/,6
@@ -2028,7 +2029,6 @@ https://quotidianocostiera.it/,5
 https://radioerre.media/,5
 https://reportergourmet.com/,5
 https://reteveneta.medianordest.it/,5
-https://rivisteweb.it/,5
 https://sardanews.it/,5
 https://sardies.it/,5
 https://sellainsights.it/,5
@@ -4279,6 +4279,7 @@ https://www.visitcascianatermelari.it/,2
 https://www.visitrivieraapuana.it/,2
 https://www.viterbox.it/,2
 https://www.viu.news/,2
+https://www.viverecivitanova.it/,2
 https://www.viveredonnacarpi.com/,2
 https://www.viverefano.it/,2
 https://www.viverejesi.it/,2
@@ -5698,6 +5699,7 @@ https://video.corrieredelmezzogiorno.corriere.it/,1
 https://video.corrieredibologna.corriere.it/,1
 https://videometro.tv/,1
 https://videonord.it/,1
+https://villavicencio.gov.co/,1
 https://vinodabere.it/,1
 https://vintagecarpet.fr/,1
 https://violawalkhome.com/,1
@@ -7961,6 +7963,7 @@ https://www.sositalia.it/,1
 https://www.sossanita.org/,1
 https://www.sottoscala9.com/,1
 https://www.soundsblog.it/,1
+https://www.soundwall.it/,1
 https://www.sovraintendenzaroma.it/,1
 https://www.spaggiari.eu/,1
 https://www.spagnacontemporanea.it/,1
@@ -8209,7 +8212,6 @@ https://www.vistaterra.it/,1
 https://www.vitulazio.it/,1
 https://www.vivendopalermo.it/,1
 https://www.viverecamerino.it/,1
-https://www.viverecivitanova.it/,1
 https://www.viverefoligno.it/,1
 https://www.vivereinsardegna.it/,1
 https://www.viverelombardia.it/,1
