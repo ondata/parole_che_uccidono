@@ -1,20 +1,20 @@
 fonte,count
-https://www.facebook.com/,4093
+https://www.facebook.com/,4094
 https://www.youtube.com/,2778
 https://www.instagram.com/,1741
 https://www.virgilio.it/,1595
 https://www.ansa.it/,1556
 https://x.com/,1488
-https://www.rainews.it/,1334
-https://www.ilrestodelcarlino.it/,1305
-https://www.lanazione.it/,1049
+https://www.rainews.it/,1335
+https://www.ilrestodelcarlino.it/,1307
+https://www.lanazione.it/,1051
 https://tg24.sky.it/,946
 https://www.ilfattoquotidiano.it/,875
 https://www.lastampa.it/,719
 https://www.fanpage.it/,691
 https://www.ilgiorno.it/,643
 https://www.open.online/,605
-https://mediasetinfinity.mediaset.it/,534
+https://mediasetinfinity.mediaset.it/,536
 https://www.repubblica.it/,458
 https://agenparl.eu/,377
 https://www.leggo.it/,372
@@ -127,11 +127,11 @@ https://www.bergamonews.it/,92
 https://www.lametino.it/,92
 https://www.ildolomiti.it/,91
 https://www.ladige.it/,91
+https://ilgiornalepopolare.it/,90
 https://it.euronews.com/,90
 https://www.corrieredellacalabria.it/,90
 https://www.lidentita.it/,90
 https://corrieredibologna.corriere.it/,89
-https://ilgiornalepopolare.it/,89
 https://www.malpensa24.it/,88
 https://www.vita.it/,87
 https://www.uisp.it/,86
@@ -251,6 +251,7 @@ https://www.pisatoday.it/,51
 https://telenord.it/,50
 https://www.camera.it/,50
 https://www.latinatoday.it/,50
+https://www.quotidianodipuglia.it/,50
 https://www.studocu.com/,50
 https://gazzettadellaspezia.com/,49
 https://libreriamo.it/,49
@@ -259,7 +260,6 @@ https://tgpadova.telenuovo.it/,49
 https://www.bluewin.ch/,49
 https://www.comune.roma.it/,49
 https://www.notizie.it/,49
-https://www.quotidianodipuglia.it/,49
 https://www.torinocronaca.it/,49
 https://www.udinetoday.it/,49
 https://www.veratv.it/,49
@@ -474,6 +474,7 @@ https://www.tusciaup.com/,28
 https://www.umbriacronaca.it/,28
 https://agr.regione.basilicata.it/,27
 https://arte.sky.it/,27
+https://bandosubito.it/,27
 https://cn24tv.it/,27
 https://edunews24.it/,27
 https://ledicola.it/,27
@@ -496,7 +497,6 @@ https://www.triesteallnews.it/,27
 https://www.vocedipopolo.it/,27
 http://www.msn.com/,26
 https://anci.lombardia.it/,26
-https://bandosubito.it/,26
 https://canaledieci.it/,26
 https://consiglio.regione.umbria.it/,26
 https://d.repubblica.it/,26
@@ -959,6 +959,7 @@ https://www.cittametropolitanaroma.it/,14
 https://www.civitanovalive.it/,14
 https://www.comune.ragusa.it/,14
 https://www.comune.vicenza.it/,14
+https://www.confinelive.it/,14
 https://www.corriereditaranto.it/,14
 https://www.cosenzachannel.it/,14
 https://www.diocesi.torino.it/,14
@@ -1020,7 +1021,6 @@ https://www.calabrianews24.com/,13
 https://www.canale7.tv/,13
 https://www.comune.terni.it/,13
 https://www.confartigianatovicenza.it/,13
-https://www.confinelive.it/,13
 https://www.corrieredellumbria.it/,13
 https://www.cronacaonline.it/,13
 https://www.cronachedellacampania.it/,13
@@ -1420,6 +1420,7 @@ https://www.ilfilo.net/,9
 https://www.ilnotiziario.net/,9
 https://www.ilportico.it/,9
 https://www.ilvescovado.it/,9
+https://www.informacalabria.it/,9
 https://www.insidertrend.it/,9
 https://www.lacittadisalerno.it/,9
 https://www.lagazzettadimassaecarrara.net/,9
@@ -1536,7 +1537,6 @@ https://www.iltelegrafolivorno.it/,8
 https://www.inferrara.it/,8
 https://www.infoaut.org/,8
 https://www.infodata.ilsole24ore.com/,8
-https://www.informacalabria.it/,8
 https://www.informazionefiscale.it/,8
 https://www.inmp.it/,8
 https://www.inquantodonna.it/,8
@@ -5568,6 +5568,7 @@ https://spi.cgilmodena.it/,1
 https://spicgilbrianza.it/,1
 https://spondasud.it/,1
 https://sport.virgilio.it/,1
+https://sport2u.tv/,1
 https://sportando.basketball/,1
 https://sportchannel214.it/,1
 https://sportello.comune.sondrio.it/,1
@@ -7229,6 +7230,7 @@ https://www.leopoldopirelli.edu.it/,1
 https://www.lesestoff.ch/,1
 https://www.lesina.it/,1
 https://www.leterredellamarcasenone.it/,1
+https://www.letruria.it/,1
 https://www.letteratu.it/,1
 https://www.letterebeniculturali.unicampania.it/,1
 https://www.lettore.org/,1
