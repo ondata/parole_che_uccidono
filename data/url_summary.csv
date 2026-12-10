@@ -1,20 +1,20 @@
 fonte,count
 https://www.facebook.com/,4102
 https://www.youtube.com/,2782
-https://www.instagram.com/,1747
+https://www.instagram.com/,1748
 https://www.virgilio.it/,1597
 https://www.ansa.it/,1559
 https://x.com/,1489
 https://www.rainews.it/,1336
-https://www.ilrestodelcarlino.it/,1308
-https://www.lanazione.it/,1052
-https://tg24.sky.it/,946
+https://www.ilrestodelcarlino.it/,1309
+https://www.lanazione.it/,1054
+https://tg24.sky.it/,947
 https://www.ilfattoquotidiano.it/,876
 https://www.lastampa.it/,720
 https://www.fanpage.it/,691
 https://www.ilgiorno.it/,645
 https://www.open.online/,608
-https://mediasetinfinity.mediaset.it/,541
+https://mediasetinfinity.mediaset.it/,542
 https://www.repubblica.it/,459
 https://agenparl.eu/,377
 https://www.leggo.it/,373
@@ -68,7 +68,7 @@ https://www.tiktok.com/,150
 https://www.tecnicadellascuola.it/,148
 https://www.la7.it/,147
 https://www.larena.it/,145
-https://www.soroptimist.it/,141
+https://www.soroptimist.it/,142
 https://www.gazzettadiparma.it/,132
 https://www.ilpost.it/,132
 https://www.napolitoday.it/,132
@@ -179,10 +179,10 @@ https://www.lanuovacalabria.it/,70
 https://www.laquilablog.it/,70
 https://m.cronachemaceratesi.it/,69
 https://telenorba.it/,69
+https://www.senato.it/,69
 https://www.avellinotoday.it/,68
 https://www.pariopportunita.gov.it/,68
 https://www.pressenza.com/,68
-https://www.senato.it/,68
 https://comunicazione.camera.it/,67
 https://www.ilgiornaledivicenza.it/,66
 https://www.cittadellaspezia.com/,65
@@ -506,6 +506,7 @@ https://primamonza.it/,26
 https://primatreviglio.it/,26
 https://www.bellunopress.it/,26
 https://www.cr.campania.it/,26
+https://www.gazzettadisiena.it/,26
 https://www.grandangoloagrigento.it/,26
 https://www.leggocassino.it/,26
 https://www.lombardianotizie.online/,26
@@ -521,7 +522,6 @@ https://rsi.ch/,25
 https://www.alfemminile.com/,25
 https://www.buonasera24.it/,25
 https://www.centritalianews.it/,25
-https://www.gazzettadisiena.it/,25
 https://www.geronimo.news/,25
 https://www.glistatigenerali.com/,25
 https://www.hashtagsicilia.it/,25
@@ -2753,6 +2753,7 @@ https://mag2.it/,3
 https://magazine.unica.it/,3
 https://mappeser.com/,3
 https://mediacentre.uniupo.it/,3
+https://mediterraneinews.it/,3
 https://metrotoday.it/,3
 https://montiprenestini.info/,3
 https://music.amazon.com/,3
@@ -3134,6 +3135,7 @@ https://www.rutiglianoonline.it/,3
 https://www.salentopocket.it/,3
 https://www.sanbaradio.it/,3
 https://www.santannatoday.it/,3
+https://www.sardegnaimmigrazione.it/,3
 https://www.sardegnaimpresa.eu/,3
 https://www.sassuolocalcio.it/,3
 https://www.sassuolooggi.it/,3
@@ -3434,7 +3436,6 @@ https://marche.lamilano.it/,2
 https://margherita.news24.city/,2
 https://mdbr.it/,2
 https://medeacontroviolenza.it/,2
-https://mediterraneinews.it/,2
 https://medpsi.web.uniroma1.it/,2
 https://melfilive.it/,2
 https://mesva.univaq.it/,2
@@ -4117,6 +4118,7 @@ https://www.partinicolive.it/,2
 https://www.passnews.it/,2
 https://www.pd-abruzzo.it/,2
 https://www.pder.it/,2
+https://www.pdeuropa.eu/,2
 https://www.pdmonza.org/,2
 https://www.pensionaticislmarche.it/,2
 https://www.peoplearepeople.it/,2
@@ -4174,6 +4176,7 @@ https://www.redattoresociale.it/,2
 https://www.reggenzadellarepubblica.sm/,2
 https://www.retechiara.it/,2
 https://www.retecontrolodio.org/,2
+https://www.reteiside.it/,2
 https://www.retekurdistan.it/,2
 https://www.revenews.it/,2
 https://www.rimininotizie.net/,2
@@ -4186,7 +4189,6 @@ https://www.salernonews24.it/,2
 https://www.salutedomani.com/,2
 https://www.santalessandro.org/,2
 https://www.sardegnaewelfare.it/,2
-https://www.sardegnaimmigrazione.it/,2
 https://www.savip.it/,2
 https://www.sbnfvg.it/,2
 https://www.scosse.org/,2
@@ -4211,6 +4213,7 @@ https://www.sinafi.org/,2
 https://www.siracusanext24.it/,2
 https://www.sistan.it/,2
 https://www.slc-cgil.it/,2
+https://www.solelibri.it/,2
 https://www.sp-ps.ch/,2
 https://www.spettacolomania.it/,2
 https://www.spettakolo.it/,2
@@ -4846,6 +4849,7 @@ https://europeannewsroom.com/,1
 https://eut.units.it/,1
 https://evangelici.net/,1
 https://evasicura.com/,1
+https://eventi.comune.vicenza.it/,1
 https://eventi.corriere.it/,1
 https://eventi.ilnuovodiario.com/,1
 https://eventi.mondadoristore.it/,1
@@ -5815,6 +5819,7 @@ https://www.albisolapallavolo.it/,1
 https://www.alfiere.online/,1
 https://www.algheronotizie.com/,1
 https://www.alibionline.it/,1
+https://www.alicost.it/,1
 https://www.alisupermercati.it/,1
 https://www.allmusicitalia.it/,1
 https://www.almaterratorino.org/,1
@@ -6915,6 +6920,7 @@ https://www.icrossano1.edu.it/,1
 https://www.icrossellacasini.edu.it/,1
 https://www.icsangiovanniboscoisernia.edu.it/,1
 https://www.icsanlucido.edu.it/,1
+https://www.icsantachiarabrindisi.edu.it/,1
 https://www.icscampomarino.edu.it/,1
 https://www.icsdonorione.edu.it/,1
 https://www.icsgermignaga.edu.it/,1
@@ -7015,6 +7021,7 @@ https://www.ilsalentomagazine.it/,1
 https://www.ilsaviglianese.com/,1
 https://www.ilsitodisicilia.it/,1
 https://www.ilsudmilano.it/,1
+https://www.ilsudonline.it/,1
 https://www.ilveronesemagazine.it/,1
 https://www.ilvespro.it/,1
 https://www.ilvortice.eu/,1
@@ -7660,7 +7667,6 @@ https://www.pcadv.org/,1
 https://www.pclavoratori.it/,1
 https://www.pdcalabria.eu/,1
 https://www.pdcomunalepontassieve.it/,1
-https://www.pdeuropa.eu/,1
 https://www.pdsenigallia.it/,1
 https://www.pdvi.it/,1
 https://www.pedagogia.it/,1
@@ -7815,7 +7821,6 @@ https://www.reportvesuviano.it/,1
 https://www.resistenzafemminista.it/,1
 https://www.resistenzequotidiane.it/,1
 https://www.rete7.cloud/,1
-https://www.reteiside.it/,1
 https://www.retemessina.it/,1
 https://www.reteperlaparita.it/,1
 https://www.reterosa.eu/,1
@@ -7966,7 +7971,6 @@ https://www.sofiaoggi.com/,1
 https://www.softwaregb.it/,1
 https://www.sogniebisogni.it/,1
 https://www.sole365.it/,1
-https://www.solelibri.it/,1
 https://www.solferino.it/,1
 https://www.solobike.it/,1
 https://www.sololalazio.it/,1
