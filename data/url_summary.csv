@@ -1,12 +1,12 @@
 fonte,count
-https://www.facebook.com/,4239
+https://www.facebook.com/,4240
 https://www.youtube.com/,2832
 https://www.instagram.com/,1801
 https://www.virgilio.it/,1631
 https://www.ansa.it/,1611
 https://x.com/,1523
 https://www.rainews.it/,1368
-https://www.ilrestodelcarlino.it/,1352
+https://www.ilrestodelcarlino.it/,1353
 https://www.lanazione.it/,1110
 https://tg24.sky.it/,980
 https://www.ilfattoquotidiano.it/,914
@@ -38,7 +38,7 @@ https://www.milanotoday.it/,245
 https://www.orizzontescuola.it/,243
 https://www.editorialedomani.it/,240
 https://questure.poliziadistato.it/,239
-https://www.ilgazzettino.it/,236
+https://www.ilgazzettino.it/,237
 https://www.agensir.it/,233
 https://m.facebook.com/,225
 https://www.rsi.ch/,217
@@ -54,8 +54,8 @@ https://roma.repubblica.it/,184
 https://prefettura.interno.gov.it/,181
 https://www.reddit.com/,181
 https://www.iodonna.it/,178
+https://www.giornaledibrescia.it/,176
 https://milano.repubblica.it/,175
-https://www.giornaledibrescia.it/,175
 https://www.lanuovasardegna.it/,171
 https://www.bolognatoday.it/,164
 https://www.foggiatoday.it/,163
@@ -86,9 +86,9 @@ https://www.ilsecoloxix.it/,121
 https://www.laprovinciacr.it/,119
 https://www.lasicilia.it/,119
 https://www.tio.ch/,119
+https://www.torinotoday.it/,119
 https://www.varesenews.it/,119
 https://www.ravennatoday.it/,118
-https://www.torinotoday.it/,118
 https://www.agrigentonotizie.it/,117
 https://www.brindisireport.it/,117
 https://www.laregione.ch/,117
@@ -135,8 +135,8 @@ https://www.ladige.it/,92
 https://www.vita.it/,91
 https://www.threads.com/,90
 https://27esimaora.corriere.it/,88
+https://www.antennasud.com/,88
 https://www.malpensa24.it/,88
-https://www.antennasud.com/,87
 https://www.ilcentro.it/,87
 https://www.uisp.it/,87
 https://www.centropagina.it/,85
@@ -453,6 +453,7 @@ https://www.mondosanita.it/,30
 https://www.quicomo.it/,30
 https://www.radiolombardia.it/,30
 https://www.reportpistoia.com/,30
+https://www.unionemonregalese.it/,30
 https://www.unipi.it/,30
 https://amp.tgcom24.mediaset.it/,29
 https://tuttoggi.info/,29
@@ -469,7 +470,6 @@ https://www.sardegnalive.net/,29
 https://www.startupbusiness.it/,29
 https://www.telefriuli.it/,29
 https://www.umbriacronaca.it/,29
-https://www.unionemonregalese.it/,29
 https://www.uniroma1.it/,29
 https://bandosubito.it/,28
 https://ildomaniditalia.eu/,28
@@ -942,6 +942,7 @@ https://www.insalutenews.it/,15
 https://www.lapressa.it/,15
 https://www.latestata.it/,15
 https://www.lavitadelpopolo.it/,15
+https://www.lavocedivenezia.it/,15
 https://www.lecceoggi.com/,15
 https://www.mim.gov.it/,15
 https://www.ondatv.tv/,15
@@ -997,7 +998,6 @@ https://www.ildiariodellavoro.it/,14
 https://www.ilgazzettinovesuviano.com/,14
 https://www.intersos.org/,14
 https://www.lamiafinanza.it/,14
-https://www.lavocedivenezia.it/,14
 https://www.leurispes.it/,14
 https://www.libraccio.it/,14
 https://www.lostrillone.tv/,14
@@ -1193,6 +1193,7 @@ https://infobandi.csvnet.it/,11
 https://inquantodonna.it/,11
 https://inveritas.news/,11
 https://invisibili.corriere.it/,11
+https://laltravoce.com/,11
 https://leccofm.it/,11
 https://luccatimes.it/,11
 https://manewspiceno.it/,11
@@ -1294,7 +1295,6 @@ https://il-catenaccio.it/,10
 https://inconsiglio.it/,10
 https://it.headtopics.com/,10
 https://ivl24.it/,10
-https://laltravoce.com/,10
 https://lavocedicesenatico.it/,10
 https://news-umbria.tuttoggi.info/,10
 https://newsmondo.it/,10
@@ -1923,6 +1923,7 @@ https://www.foe.it/,6
 https://www.fondazionelibellula.com/,6
 https://www.fuoriluogo.it/,6
 https://www.gazzettadiascoli.com/,6
+https://www.gazzettadisalerno.it/,6
 https://www.geniusreview.eu/,6
 https://www.giornaleditaranto.com/,6
 https://www.giraffaonlus.it/,6
@@ -2173,7 +2174,6 @@ https://www.focus-scuola.it/,5
 https://www.fondazioneassistentisociali.com/,5
 https://www.fotospot.it/,5
 https://www.fpi.it/,5
-https://www.gazzettadisalerno.it/,5
 https://www.gazzettinodelchianti.it/,5
 https://www.genova3000.it/,5
 https://www.genteditalia.org/,5
@@ -2608,6 +2608,7 @@ https://www.piacenzadiario.it/,4
 https://www.picenotime.it/,4
 https://www.primapaginacastelvetrano.it/,4
 https://www.primapaginanews.it/,4
+https://www.primastampa.it/,4
 https://www.provincia.fe.it/,4
 https://www.provincia.mantova.it/,4
 https://www.psy.it/,4
@@ -2772,6 +2773,7 @@ https://ilregno.it/,3
 https://ilsalvagente.it/,3
 https://inchiostrovirtuale.it/,3
 https://indicatoreweb.it/,3
+https://informat.ro/,3
 https://informazionefacile.it/,3
 https://iris.uniroma1.it/,3
 https://iris.unito.it/,3
@@ -3152,7 +3154,6 @@ https://www.pozzuolinews24.it/,3
 https://www.preserreedintorni.it/,3
 https://www.primacampania.it/,3
 https://www.primapaginachiusi.it/,3
-https://www.primastampa.it/,3
 https://www.progettoitalianews.net/,3
 https://www.programmaintegra.it/,3
 https://www.provincia.latina.it/,3
@@ -3383,6 +3384,7 @@ https://corpo10.eu/,2
 https://corrieredellosport.vivaticket.it/,2
 https://corsi.unisa.it/,2
 https://cral.regione.puglia.it/,2
+https://cris.unibo.it/,2
 https://crotoneok.it/,2
 https://csvassovoce.it/,2
 https://cub.it/,2
@@ -3456,7 +3458,6 @@ https://ilnuovorinascimento.org/,2
 https://iltag.it/,2
 https://iltime.it/,2
 https://imagazine.it/,2
-https://informat.ro/,2
 https://ing.org/,2
 https://inliberauscita.it/,2
 https://innovationisland.it/,2
@@ -3677,6 +3678,7 @@ https://www.aslcagliari.it/,2
 https://www.aslimitaly.it/,2
 https://www.aslroma5.it/,2
 https://www.aslto3.piemonte.it/,2
+https://www.asp.messina.it/,2
 https://www.asp.rg.it/,2
 https://www.aspbasilicata.it/,2
 https://www.asppalermo.org/,2
@@ -4593,6 +4595,7 @@ https://avvertenze.aduc.it/,1
 https://avvocatipalermo.it/,1
 https://avvocatocapecelatro.it/,1
 https://avvocatofabiovincenzi.it/,1
+https://avvocatogiovannigualterotti.it/,1
 https://avvocatomattiafontana.com/,1
 https://avvoclic.ordineavvocatifoggia.it/,1
 https://azzurrarinaldi.substack.com/,1
@@ -4830,7 +4833,6 @@ https://creditiecmgratis.it/,1
 https://cri.intervieweb.it/,1
 https://cribelluno.it/,1
 https://criminologiaicis.it/,1
-https://cris.unibo.it/,1
 https://cristiansdisanzorz.blogspot.com/,1
 https://criticaliberale.it/,1
 https://cronacadinapoli.it/,1
@@ -6052,7 +6054,6 @@ https://www.aslcn2.it/,1
 https://www.asloristano.it/,1
 https://www.aslroma2.it/,1
 https://www.asnali.org/,1
-https://www.asp.messina.it/,1
 https://www.asphi.it/,1
 https://www.aspicodv.com/,1
 https://www.asroma.com/,1
@@ -7844,6 +7845,7 @@ https://www.polisfutura.com/,1
 https://www.politicainsieme.com/,1
 https://www.polizialocale.com/,1
 https://www.polizialocalebg.it/,1
+https://www.polobibliotecario.biella.it/,1
 https://www.pologalileidonboscocardito.edu.it/,1
 https://www.pololicealecv.edu.it/,1
 https://www.ponzaracconta.it/,1
@@ -7917,6 +7919,7 @@ https://www.quiamagazine.it/,1
 https://www.quinewsvalbisenzio.it/,1
 https://www.quintapagina.eu/,1
 https://www.quotidianonapoli.it/,1
+https://www.radio1one.it/,1
 https://www.radioascoli.it/,1
 https://www.radioasolo.com/,1
 https://www.radiodolcevita.it/,1
@@ -8346,6 +8349,7 @@ https://www.verdiemiliaromagna.org/,1
 https://www.vergagela.edu.it/,1
 https://www.vergaviagrande.edu.it/,1
 https://www.veronafedele.it/,1
+https://www.veronaonline.it/,1
 https://www.vesuvianonews.it/,1
 https://www.vibeevents.it/,1
 https://www.videoandria.com/,1
