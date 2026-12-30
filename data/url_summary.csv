@@ -1,6 +1,6 @@
 fonte,count
 https://www.facebook.com/,4243
-https://www.youtube.com/,2836
+https://www.youtube.com/,2838
 https://www.instagram.com/,1802
 https://www.virgilio.it/,1633
 https://www.ansa.it/,1614
@@ -9,7 +9,7 @@ https://www.rainews.it/,1370
 https://www.ilrestodelcarlino.it/,1353
 https://www.lanazione.it/,1111
 https://tg24.sky.it/,982
-https://www.ilfattoquotidiano.it/,915
+https://www.ilfattoquotidiano.it/,916
 https://www.lastampa.it/,751
 https://www.fanpage.it/,716
 https://www.ilgiorno.it/,665
@@ -44,8 +44,8 @@ https://m.facebook.com/,225
 https://www.rsi.ch/,217
 https://www.iltirreno.it/,213
 https://www.vanityfair.it/,212
+https://www.giustiziainsieme.it/,211
 https://it.linkedin.com/,210
-https://www.giustiziainsieme.it/,210
 https://www.9colonne.it/,204
 https://www.palermotoday.it/,203
 https://roma.corriere.it/,201
@@ -64,7 +64,7 @@ https://alleyoop.ilsole24ore.com/,161
 https://www.corriereadriatico.it/,160
 https://www.msn.com/,157
 https://www.tiktok.com/,157
-https://www.cdt.ch/,153
+https://www.cdt.ch/,154
 https://www.larena.it/,151
 https://www.tecnicadellascuola.it/,150
 https://www.soroptimist.it/,148
@@ -80,8 +80,8 @@ https://www.agenziagiornalisticaopinione.it/,127
 https://www.radioradicale.it/,127
 https://tg.la7.it/,126
 https://www.padovaoggi.it/,125
+https://www.ilsecoloxix.it/,124
 https://www.ecodibergamo.it/,123
-https://www.ilsecoloxix.it/,123
 https://www.agenzianova.com/,121
 https://www.lasicilia.it/,120
 https://www.torinotoday.it/,120
@@ -105,8 +105,8 @@ https://it.cibercuba.com/,112
 https://www.cataniatoday.it/,112
 https://www.perugiatoday.it/,111
 https://www.veneziatoday.it/,111
+https://www.mattinopadova.it/,110
 https://www.forlitoday.it/,109
-https://www.mattinopadova.it/,109
 https://www.lapresse.it/,107
 https://www.vaticannews.va/,107
 https://www.borsaitaliana.it/,106
@@ -192,6 +192,7 @@ https://qds.it/,67
 https://www.comune.napoli.it/,67
 https://www.ilfoglio.it/,67
 https://www.poliziadistato.it/,67
+https://tgverona.telenuovo.it/,66
 https://www.ilreggino.it/,66
 https://www.lacnews24.it/,66
 https://www.rtl.it/,66
@@ -199,7 +200,6 @@ https://www.trmtv.it/,66
 https://www.zazoom.it/,66
 https://calabria7.news/,65
 https://palermo.repubblica.it/,65
-https://tgverona.telenuovo.it/,65
 https://torino.repubblica.it/,65
 https://www.gazzettadimodena.it/,65
 https://www.gazzettadireggio.it/,65
@@ -594,6 +594,7 @@ https://otticheparallelemagazine.com/,23
 https://pagellapolitica.it/,23
 https://primalecco.it/,23
 https://www.abruzzopopolare.com/,23
+https://www.abruzzospeciale.it/,23
 https://www.ascuolaoggi.com/,23
 https://www.ciociariaoggi.it/,23
 https://www.cosenzapost.it/,23
@@ -620,7 +621,6 @@ https://bariseranews.it/,22
 https://lavocedinewyork.com/,22
 https://marcheinfinite.com/,22
 https://umbria7.it/,22
-https://www.abruzzospeciale.it/,22
 https://www.aibi.it/,22
 https://www.catanzaroinforma.it/,22
 https://www.coe.int/,22
@@ -2741,6 +2741,7 @@ https://comune.agropoli.sa.it/,3
 https://comune.limbiate.mb.it/,3
 https://comune.vallefoglia.pu.it/,3
 https://confedertecnica.it/,3
+https://confronto.eu/,3
 https://corrieredicarmagnola.it/,3
 https://corsi.tecnicadellascuola.it/,3
 https://cpop.it/,3
@@ -3376,7 +3377,6 @@ https://comune.trepuzzi.le.it/,2
 https://comune.verucchio.rn.it/,2
 https://comunicatistampa.comune.torino.it/,2
 https://comunicattive.it/,2
-https://confronto.eu/,2
 https://consiglieradiparita.regione.basilicata.it/,2
 https://convittonazionalemariocutelli.edu.it/,2
 https://cooperativaeva.com/,2
@@ -7753,6 +7753,7 @@ https://www.orientajob.com/,1
 https://www.orlandomagazine.it/,1
 https://www.orogastronomico.it/,1
 https://www.orthoacademy.it/,1
+https://www.osce.org/,1
 https://www.osimoedintorni.info/,1
 https://www.ospedale-evangelico.it/,1
 https://www.ospedaledierba.it/,1
